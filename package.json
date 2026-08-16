@@ -1,5 +1,8 @@
 {
   "name": "deploymind-demo-app",
   "version": "1.0.0",
+  "scripts": {
+    "build": "node -e \"require('express')\""
+  },
   "dependencies": {}
 }
